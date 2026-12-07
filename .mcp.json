@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nuet": {
+      "type": "http",
+      "url": "https://mcp.nuet.ai/mcp"
+    }
+  }
+}

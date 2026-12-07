@@ -1,0 +1,20 @@
+{
+  "name": "nuet",
+  "displayName": "Nuet",
+  "version": "1.0.0",
+  "description": "Household calendar, daily tasks, and life admin assistant. Everything in hand. Less in your head.",
+  "author": {
+    "name": "Nuet Inc.",
+    "url": "https://nuet.ai",
+    "email": "support@nuet.ai"
+  },
+  "homepage": "https://nuet.ai",
+  "license": "MIT",
+  "keywords": [
+    "household",
+    "calendar",
+    "family",
+    "tasks",
+    "life-admin"
+  ]
+}
