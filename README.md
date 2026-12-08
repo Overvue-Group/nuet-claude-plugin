@@ -15,7 +15,7 @@ Nuet uses OAuth 2.1 with PKCE (`S256`) at `https://mcp.nuet.ai`. During authoriz
 
 ## Support and Privacy
 
-- Website: https://nuet.ai
-- Privacy Policy: https://nuet.ai/privacy
-- Terms of Service: https://nuet.ai/terms
+- Website: https://www.nuet.ai/
+- Privacy Policy: https://app.nuet.ai/privacy-policy.html
+- Terms of Service: https://app.nuet.ai/terms-of-service.html
 - Support: mailto:support@nuet.ai
