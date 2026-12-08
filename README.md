@@ -2,16 +2,39 @@
 
 Nuet is the intelligent parent assistant that quietly keeps track of the family schedule, school events, daily action items, and life admin renewals in one place. Everything in hand. Less in your head.
 
+## Requirements and Setup
+
+- **Account required**: An active Nuet account (created in the Nuet iOS or Android app) on an active Nuet plan.
+- **Endpoint**: Remote Streamable HTTP MCP server at `https://mcp.nuet.ai/mcp`.
+- **Connect**: Install the plugin or add the `nuet` connector in your assistant, then sign in with your Nuet account and approve access during the OAuth prompt.
+
 ## Capabilities
 
-- **Household context**: View the household canonical IANA timezone, family members, children, schools, and granted domain permissions (`household_get_context`).
-- **Today and Actions**: Retrieve a unified daily brief combining calendar events, due tasks, and due or overdue Life conditions (`today_get_brief`), and create, update, or remove tasks (`today_create_action`, `today_update_action`, `today_delete_action`).
+- **Household context**: View your household canonical IANA timezone, family members, children, schools, and active domain permissions (`household_get_context`).
+- **Today and Actions**: Retrieve a unified daily brief combining today's calendar events, due tasks, and due or overdue Life renewals (`today_get_brief`), and create, update, or remove action items (`today_create_action`, `today_update_action`, `today_delete_action`).
 - **Calendar**: List, inspect, create, update, and remove household calendar events across date ranges (`calendar_list_events`, `calendar_get_event`, `calendar_create_event`, `calendar_update_event`, `calendar_delete_event`).
-- **Life and Obligations**: Manage tracked household entities (people, pets, vehicles, properties, subscriptions, insurance, documents), the icon on a person or asset, and recurring renewals or deadlines (`life_list_items`, `life_get_item`, `life_create_item`, `life_update_item`, `life_delete_item`, `life_set_avatar`, `life_create_condition`, `life_update_condition`, `life_delete_condition`).
+- **Life and Obligations**: Manage tracked household entities (people, pets, vehicles, properties, and obligations such as insurance, subscriptions, utilities, licences, and memberships), set an avatar or icon on a person or asset, and track recurring renewals or deadlines (`life_list_items`, `life_get_item`, `life_create_item`, `life_update_item`, `life_delete_item`, `life_set_avatar`, `life_create_condition`, `life_update_condition`, `life_delete_condition`).
 
-## Authentication and Permissions
+## Included Skills
 
-Nuet uses OAuth 2.1 with PKCE (`S256`) at `https://mcp.nuet.ai`. During authorization, you select your household and configure per-domain permissions (Calendar, Today & Actions, Life) as Read & write, Read only, or No access. You can revoke or change access at any time from your Nuet profile.
+- **`morning-brief`**: Summarizes today's household schedule, due action items, and upcoming or overdue Life renewals in your household timezone.
+- **`family-logistics`**: Coordinates family calendar schedules, school events, and event-linked preparation tasks across date ranges.
+- **`life-admin`**: Tracks household entities and recurring renewals or deadlines across people, pets, vehicles, properties, and obligations.
+
+## Example Prompts
+
+- "What does our day look like today?"
+- "What is on our family calendar for the next 7 days?"
+- "Add a reminder for tomorrow to sign the school field trip consent form."
+- "When does our passport, vehicle check, or home insurance next come up for renewal?" (Requires Life access enabled in the Nuet app.)
+
+## Authentication, Permissions, and Data Handling
+
+Nuet uses OAuth 2.1 with PKCE (`S256`) at `https://mcp.nuet.ai`. When you approve access on the web consent screen, **Calendar** and **Today & Actions** start at **Read & write**, while **Life** starts at **No access** by default.
+
+You can set per-domain permissions (**Read & write**, **Read only**, or **No access** for Calendar, Today, and Life) or disconnect an assistant at any time in the Nuet app under **Profile > Connected assistants**.
+
+Tools only return structured household schedule, task, and Life records permitted by your active scopes, with sensitive identity and financial numbers masked. Raw inbox messages are not exposed through this connector.
 
 ## Support and Privacy
 
