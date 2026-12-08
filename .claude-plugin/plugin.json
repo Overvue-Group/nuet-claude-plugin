@@ -10,6 +10,11 @@
   },
   "homepage": "https://nuet.ai",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Overvue-Group/nuet-claude-plugin/blob/main/README.md",
+  "supportUrl": "https://www.nuet.ai/support",
+  "privacyPolicyUrl": "https://app.nuet.ai/privacy-policy.html",
+  "termsOfServiceUrl": "https://app.nuet.ai/terms-of-service.html",
   "keywords": [
     "household",
     "calendar",
