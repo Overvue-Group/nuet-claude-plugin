@@ -38,6 +38,7 @@ Tools only return structured household schedule, task, and Life records permitte
 
 ## Support and Privacy
 
+- Guide & setup: https://www.nuet.ai/mcp/
 - Website: https://www.nuet.ai/
 - Privacy Policy: https://app.nuet.ai/privacy-policy.html
 - Terms of Service: https://app.nuet.ai/terms-of-service.html
