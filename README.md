@@ -11,9 +11,9 @@ Nuet is the intelligent parent assistant that quietly keeps track of the family 
 ## Capabilities
 
 - **Household context**: View your household canonical IANA timezone, family members, children, schools, and active domain permissions (`household_get_context`).
-- **Today and Actions**: Retrieve a unified daily brief combining today's calendar events, due tasks, and due or overdue Life renewals (`today_get_brief`), and create, update, or remove action items (`today_create_action`, `today_update_action`, `today_delete_action`).
+- **Today and Tasks**: Retrieve a unified daily brief combining today's calendar events, due tasks, and due or overdue Life renewals (`today_get_brief`), manage standalone, recurring, and entity-linked tasks (`task_list`, `task_create`, `task_update`, `task_complete`, `task_dismiss`), and create, update, or remove action items (`today_create_action`, `today_update_action`, `today_delete_action`).
 - **Calendar**: List, inspect, create, update, and remove household calendar events across date ranges (`calendar_list_events`, `calendar_get_event`, `calendar_create_event`, `calendar_update_event`, `calendar_delete_event`).
-- **Life and Obligations**: Manage tracked household entities (people, pets, vehicles, properties, and obligations such as insurance, subscriptions, utilities, licences, and memberships), set an avatar or icon on a person or asset, and track recurring renewals or deadlines (`life_list_items`, `life_get_item`, `life_create_item`, `life_update_item`, `life_delete_item`, `life_set_avatar`, `life_create_condition`, `life_update_condition`, `life_delete_condition`).
+- **Life and Obligations**: Manage tracked household entities (people, pets, vehicles, properties, and obligations such as insurance, subscriptions, utilities, licences, and memberships), set an avatar or icon on anything tracked in Life, and track recurring renewals or deadlines (`life_list_items`, `life_get_item`, `life_create_item`, `life_update_item`, `life_delete_item`, `life_set_avatar`, `life_create_condition`, `life_update_condition`, `life_delete_condition`).
 
 ## Included Skills
 

@@ -13,11 +13,11 @@ The asset graph uses nine entity types: `person`, `pet`, `organisation`, `proper
 
 ## Available Tools
 
-- `life_list_items` / `life_get_item`: Lists tracked Life entities or retrieves one `ent_` record. Each item includes its icon when one is stored, its conditions when requested, and active relationship edges (`relationship_type`, `direction`, `target_item_id`, `target_name`, `target_entity_type`, `target_sub_type`).
+- `life_list_items` / `life_get_item`: Lists tracked Life entities or retrieves one `ent_` record. Each item includes its icon when one is stored, its conditions when requested, active relationship edges (`relationship_type`, `direction`, `target_item_id`, `target_name`, `target_entity_type`, `target_sub_type`), and on `life_get_item`, attached `open_tasks` when `nuet:today:read` is granted.
 - `brain_get_schema`: Returns the signed asset graph map, including entity types, sub-types, fields, and relationship types.
 - `brain_query_graph`: Reads one hop of typed relationships around an `ent_` record, with an optional named second hop.
 - `life_link_items` / `life_unlink_items`: Creates or ends a typed relationship between two Life entities.
-- `life_set_avatar`: Stores a photo the assistant already has as the icon on a Life person or asset (`ent_`).
+- `life_set_avatar`: Stores a photo the assistant already has as the icon on anything tracked in Life (`ent_`).
 - `life_create_item` / `life_update_item` / `life_delete_item`: Creates, updates, or deletes a Life entity.
 - `life_create_condition` / `life_update_condition` / `life_delete_condition`: Creates, updates, completes, pauses, or deletes a tracked deadline or renewal condition (`cnd_`).
 
